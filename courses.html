@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Courses | ISBAT Student Portal</title>
+
+  <!-- External CSS: layout -->
+  <link rel="stylesheet" href="portal.css">
+
+  <!-- Internal CSS: timetable course colours -->
+  <style>
+    .webtech { background: #DCEBFB; color: #0C3B6E; }
+    .cprog   { background: #E1F5EE; color: #085041; }
+    .dbsys   { background: #FBE9D7; color: #6B3410; }
+    .network { background: #EBE3F7; color: #3F2377; }
+    h2.first { margin-top: 0; }
+  </style>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-mark">IS</div>
+      <span class="logo-text">ISBAT</span>
+    </div>
+    <div class="student-name">
+      <strong>Jassim</strong>
+      Diploma in IT
+    </div>
+    <nav class="nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html" class="active">My Courses</a>
+      <a href="fees.html">Fee Statement</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="page-head">
+      <div>
+        <h1>My Courses</h1>
+        <p class="date-line">Semester courses and weekly timetable</p>
+      </div>
+    </header>
+
+    <h2 class="first">Enrolled Courses</h2>
+    <div class="table-wrap">
+      <table class="course-table">
+        <thead>
+          <tr>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Credits</th>
+            <th>Lecturer</th>
+            <th>Room</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>DIT 2101</td>
+            <td>Web Technologies</td>
+            <td>4</td>
+            <td>Mr. David Okello</td>
+            <td>Computer Lab 3</td>
+            <td><span class="badge" style="background:#E1F5EE; color:#085041;">Active</span></td>
+          </tr>
+          <tr>
+            <td>DIT 2102</td>
+            <td>C Programming</td>
+            <td>4</td>
+            <td>Ms. Sarah Nakato</td>
+            <td>Computer Lab 1</td>
+            <td><span class="badge" style="background:#E1F5EE; color:#085041;">Active</span></td>
+          </tr>
+          <tr>
+            <td>DIT 2103</td>
+            <td>Database Systems</td>
+            <td>3</td>
+            <td>Dr. Grace Atim</td>
+            <td>Room B204</td>
+            <td><span class="badge" style="background:#E1F5EE; color:#085041;">Active</span></td>
+          </tr>
+          <tr>
+            <td>DIT 2104</td>
+            <td>Computer Networks</td>
+            <td>3</td>
+            <td>Mr. Peter Ssemwogerere</td>
+            <td>Networking Lab</td>
+            <td><span class="badge" style="background:#E1F5EE; color:#085041;">Active</span></td>
+          </tr>
+          <tr>
+            <td>DIT 2105</td>
+            <td>Systems Analysis and Design</td>
+            <td>3</td>
+            <td>Ms. Ruth Namutebi</td>
+            <td>Room A305</td>
+            <td><span class="badge" style="background:#FAEEDA; color:#633806;">Pending</span></td>
+          </tr>
+          <tr>
+            <td>BUS 2101</td>
+            <td>Communication Skills</td>
+            <td>2</td>
+            <td>Mr. Isaac Mugisha</td>
+            <td>Lecture Hall A</td>
+            <td><span class="badge" style="background:#FAEEDA; color:#633806;">Pending</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Weekly Timetable</h2>
+    <div class="table-wrap">
+      <table class="timetable">
+        <thead>
+          <tr>
+            <th class="time">Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- 8:00 -->
+          <tr>
+            <th class="time">8:00 – 9:00</th>
+            <td rowspan="2" class="webtech">Web Technologies<small>Lab 3</small></td>
+            <td></td>
+            <td rowspan="2" class="cprog">C Programming<small>Lab 1</small></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <!-- 9:00 -->
+          <tr>
+            <th class="time">9:00 – 10:00</th>
+            <td rowspan="2" class="network">Computer Networks<small>Networking Lab</small></td>
+            <td rowspan="2" class="webtech">Web Technologies<small>Lab 3</small></td>
+            <td></td>
+          </tr>
+          <!-- 10:00 -->
+          <tr>
+            <th class="time">10:00 – 11:00</th>
+            <td rowspan="2" class="cprog">C Programming<small>Lab 1</small></td>
+            <td class="dbsys">Database Systems<small>B204</small></td>
+            <td></td>
+          </tr>
+          <!-- 11:00 -->
+          <tr>
+            <th class="time">11:00 – 12:00</th>
+            <td></td>
+            <td></td>
+            <td class="network">Computer Networks<small>Networking Lab</small></td>
+            <td></td>
+          </tr>
+          <!-- 12:00 -->
+          <tr>
+            <th class="time">12:00 – 13:00</th>
+            <td></td><td></td><td></td><td></td><td></td>
+          </tr>
+          <!-- 13:00: lunch spans all five day columns -->
+          <tr>
+            <th class="time">13:00 – 14:00</th>
+            <td colspan="5" class="lunch">Lunch break</td>
+          </tr>
+          <!-- 14:00 -->
+          <tr>
+            <th class="time">14:00 – 15:00</th>
+            <td></td><td></td><td></td><td></td>
+            <td rowspan="2" class="dbsys">Database Systems<small>B204</small></td>
+          </tr>
+          <!-- 15:00 -->
+          <tr>
+            <th class="time">15:00 – 16:00</th>
+            <td></td><td></td><td></td><td></td>
+          </tr>
+          <!-- 16:00 -->
+          <tr>
+            <th class="time">16:00 – 17:00</th>
+            <td></td><td></td><td></td><td></td><td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* ISBAT Student Self-Service Portal — shared layout (external CSS) */
+
+:root {
+  --navy: #1A1A2E;
+  --navy-soft: #2A2A47;
+  --gold: #D9A93B;
+  --paper: #F5F6FA;
+  --ink: #1F2233;
+  --muted: #666A80;
+  --line: #D9DCE6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100vh;
+  background: #1A1A2E;
+  color: #fff;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px 20px;
+  border-bottom: 1px solid var(--navy-soft);
+}
+
+.logo-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-text {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.student-name {
+  padding: 16px 20px;
+  font-size: 13px;
+  color: #B9BBD0;
+  border-bottom: 1px solid var(--navy-soft);
+}
+
+.student-name strong {
+  display: block;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.nav { margin-top: 12px; }
+
+.nav a {
+  display: block;
+  padding: 10px 20px;
+  color: #D5D7E6;
+  text-decoration: none;
+  border-left: 3px solid transparent;
+}
+
+.nav a:hover { background: var(--navy-soft); color: #fff; }
+
+.nav a.active {
+  background: var(--navy-soft);
+  color: #fff;
+  border-left-color: var(--gold);
+}
+
+.nav a:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+/* ---------- Main area ---------- */
+.main {
+  margin-left: 200px;
+  padding: 32px 40px 48px;
+  max-width: 1100px;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.page-head h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.date-line {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin: 36px 0 14px;
+}
+
+/* ---------- Metric cards (Flexbox) ---------- */
+.metrics {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.metric-card {
+  flex: 1 1 200px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+}
+
+.metric-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.metric-value {
+  margin: 6px 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.metric-note {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+table { border-collapse: collapse; width: 100%; }
+
+.course-table th,
+.course-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.course-table th {
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.course-table tr:last-child td { border-bottom: none; }
+.course-table tbody tr:hover { background: #FAFAFD; }
+
+/* ---------- Timetable ---------- */
+.timetable { table-layout: fixed; min-width: 720px; }
+
+.timetable th,
+.timetable td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: center;
+  height: 46px;
+  font-size: 13px;
+}
+
+.timetable thead th {
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600;
+}
+
+.timetable .time {
+  width: 110px;
+  background: #F0F1F7;
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.timetable .lunch {
+  background: #F0F1F7;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.timetable td small { display: block; font-weight: 400; }
+
+/* ---------- Placeholder pages ---------- */
+.placeholder {
+  background: #fff;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  padding: 48px 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 18px;
+  background: var(--navy);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 720px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+  .nav { display: flex; flex-wrap: wrap; }
+  .main { margin-left: 0; padding: 24px 16px 40px; }
+}
